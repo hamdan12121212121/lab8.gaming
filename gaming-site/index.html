@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pixel Vault: reviews, picks and weekly lobbies for Action, Racing and Strategy games.">
+  <title>Pixel Vault | Find Your Next Game</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body id="top">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top vault-nav">
+  <div class="container">
+    <a class="navbar-brand" href="#top">Pixel Vault</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#top">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#games">Games</a></li>
+        <li class="nav-item"><a class="nav-link" href="#plan">Join</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Player Tips</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="#tips">Best Setup</a></li>
+            <li><a class="dropdown-item" href="#tips">Controls Guide</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#tips">Play Safe</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero d-flex align-items-center">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <h1 class="display-3">Press start on your next favourite game</h1>
+        <p class="lead my-4">From fast shooters to slow-burn strategy, we test every game ourselves and run weekly lobbies so you never play alone.</p>
+        <a href="#games" class="btn btn-accent btn-lg me-2">Browse games</a>
+        <a href="#plan" class="btn btn-outline-light btn-lg">Join a lobby</a>
+      </div>
+    </div>
+    <div class="jump mt-5">
+      <p class="small mb-2">Jump straight to a genre</p>
+      <div class="d-flex flex-wrap gap-2">
+        <a href="#action" class="chip">Action</a>
+        <a href="#racing" class="chip">Racing</a>
+        <a href="#strategy" class="chip">Strategy</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- GAMES -->
+<section id="games" class="py-5">
+  <div class="container">
+    <h2>Popular games</h2>
+    <p class="text-muted-vault">Pick a genre. We found the best of it.</p>
+
+    <div class="row mb-4">
+      <div class="col-md-6 col-lg-4">
+        <input type="search" id="searchBox" class="form-control" placeholder="Search: Action, Racing, Strategy" aria-label="Search games">
+      </div>
+    </div>
+
+    <div class="row g-4" id="gameList">
+      <div class="col-md-6 col-lg-4 game-card" id="action">
+        <div class="card h-100">
+          <div class="card-img-top art art-action" role="img" aria-label="Neon cityscape for an action game"></div>
+          <div class="card-body">
+            <span class="badge bg-info text-dark">1-4 players</span>
+            <span class="badge bg-secondary">PC / Console</span>
+            <h3 class="h5 mt-3">Neon Strike</h3>
+            <p>Fast co-op shooter set in a rain-soaked city. Short missions, big boss fights.</p>
+            <ul>
+              <li>Co-op missions</li>
+              <li>Weekly boss raids</li>
+            </ul>
+          </div>
+          <div class="card-footer d-flex justify-content-between align-items-center">
+            <strong>Rs. 3,500</strong>
+            <a href="#plan" class="btn btn-accent btn-sm">Play now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 game-card" id="racing">
+        <div class="card h-100">
+          <div class="card-img-top art art-racing" role="img" aria-label="Sunset road for a racing game"></div>
+          <div class="card-body">
+            <span class="badge bg-info text-dark">1-8 players</span>
+            <span class="badge bg-secondary">Mobile / PC</span>
+            <h3 class="h5 mt-3">Dust Circuit Racing</h3>
+            <p>Drift through desert tracks and mountain passes, solo or in online leagues.</p>
+            <ul>
+              <li>Online leagues</li>
+              <li>Car tuning</li>
+              <li>Daily time trials</li>
+            </ul>
+          </div>
+          <div class="card-footer d-flex justify-content-between align-items-center">
+            <strong>Rs. 1,800</strong>
+            <a href="#plan" class="btn btn-accent btn-sm">Play now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 game-card" id="strategy">
+        <div class="card h-100">
+          <div class="card-img-top art art-strategy" role="img" aria-label="Map grid for a strategy game"></div>
+          <div class="card-body">
+            <span class="badge bg-info text-dark">1-6 players</span>
+            <span class="badge bg-secondary">PC</span>
+            <h3 class="h5 mt-3">Crown &amp; Citadel Strategy</h3>
+            <p>Build a kingdom, train armies and outsmart rivals on a living map.</p>
+            <ul>
+              <li>Real-time battles</li>
+              <li>Alliance chat</li>
+            </ul>
+          </div>
+          <div class="card-footer d-flex justify-content-between align-items-center">
+            <strong>Rs. 2,900</strong>
+            <a href="#plan" class="btn btn-accent btn-sm">Play now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p id="noResult" class="alert alert-warning mt-4 d-none">No game matches your search. Try "Action", "Racing" or "Strategy".</p>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="py-5 band">
+  <div class="container">
+    <h2 class="mb-4">Why play with us</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><h3 class="h5">Tested by players</h3><p>Every game gets at least ten hours of play before we recommend it.</p></div>
+      <div class="col-md-4"><h3 class="h5">Friendly lobbies</h3><p>Weekly matches with moderators, so you meet teammates, not trolls.</p></div>
+      <div class="col-md-4"><h3 class="h5">Honest prices</h3><p>The price you see is the price you pay. No surprise add-ons.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIPS -->
+<section id="tips" class="py-5">
+  <div class="container">
+    <h2>Player tips</h2>
+    <p class="text-muted-vault">Three things to sort out before your first match.</p>
+    <div class="row g-4">
+      <div class="col-md-4"><h3 class="h5">Best setup</h3><p>Use a wired connection if you can, lower your graphics until the frame rate stays steady, and keep the screen at eye level.</p></div>
+      <div class="col-md-4"><h3 class="h5">Controls guide</h3><p>Spend five minutes in the settings. Remap buttons you reach for awkwardly and lower sensitivity until your aim feels calm.</p></div>
+      <div class="col-md-4"><h3 class="h5">Play safe</h3><p>Take a break every hour, never share passwords, and report anyone who harasses you in chat.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section id="plan" class="py-5 band">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-7">
+        <h2>Join a lobby</h2>
+        <p class="text-muted-vault">Tell us what you play. We reply with a match time.</p>
+
+        <form id="joinForm" novalidate>
+          <div class="mb-3">
+            <label for="name" class="form-label">Gamer tag</label>
+            <input type="text" id="name" class="form-control" required minlength="3">
+            <div class="invalid-feedback">Enter a tag with at least 3 characters.</div>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" id="email" class="form-control" required>
+            <div class="invalid-feedback">Enter a valid email address.</div>
+          </div>
+          <div class="mb-3">
+            <label for="game" class="form-label">Game *</label>
+            <select id="game" class="form-select" required>
+              <option value="">Choose a game</option>
+              <option>Neon Strike</option>
+              <option>Dust Circuit Racing</option>
+              <option>Crown &amp; Citadel Strategy</option>
+            </select>
+            <div class="invalid-feedback">Choose a game.</div>
+          </div>
+          <div class="mb-3">
+            <label for="players" class="form-label">Number of players</label>
+            <input type="number" id="players" class="form-control" min="1" max="8" value="1" required>
+            <div class="invalid-feedback">Enter a number between 1 and 8.</div>
+          </div>
+          <div class="mb-3">
+            <label for="msg" class="form-label">Anything we should know?</label>
+            <textarea id="msg" class="form-control" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn-accent">Send request</button>
+        </form>
+
+        <div id="success" class="alert alert-success mt-3 d-none" role="alert">
+          Thank you! We got your request and will reply by email.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-5 vault-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-5">
+        <h5>Pixel Vault</h5>
+        <p>A student gaming project. Honest reviews, friendly lobbies, no hidden costs.</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h6>Explore</h6>
+        <ul class="list-unstyled">
+          <li><a href="#top">Home</a></li>
+          <li><a href="#games">Games</a></li>
+          <li><a href="#tips">Player Tips</a></li>
+          <li><a href="#plan">Join</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-4">
+        <h6>Contact</h6>
+        <p class="mb-1">Kohat, Khyber Pakhtunkhwa</p>
+        <p class="mb-1">hello@pixelvault.pk</p>
+        <p>+92 300 1234567</p>
+        <a href="#" class="me-2" aria-label="Discord">Discord</a>
+        <a href="#" class="me-2" aria-label="YouTube">YouTube</a>
+        <a href="#" aria-label="Twitch">Twitch</a>
+      </div>
+    </div>
+    <hr>
+    <p class="small mb-0">&copy; 2026 Pixel Vault. Web Development Lab project.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
